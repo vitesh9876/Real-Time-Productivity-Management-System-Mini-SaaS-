@@ -2,6 +2,15 @@
 
 # Real-Time Productivity Management System (Mini SaaS)
 
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Purpose** | MERN task management application with dynamic priority scoring, WebSocket synchronization and productivity insights. |
+| **Stack** | React, Redux Toolkit, Node.js, Express, MongoDB, Socket.IO |
+| **Quick note** | Start the backend and frontend separately; configure MongoDB and JWT settings first. |
+
+
 A comprehensive real-time task management application built with the MERN stack. This system features a dynamic prioritization engine, real-time updates via WebSockets, and personalized productivity insights.
 
 ## 🚀 Key Features
