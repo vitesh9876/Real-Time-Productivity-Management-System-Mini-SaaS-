@@ -1,3 +1,5 @@
+[![License](https://img.shields.io/badge/License-MIT-2ea44f)](LICENSE)
+
 # Real-Time Productivity Management System (Mini SaaS)
 
 A comprehensive real-time task management application built with the MERN stack. This system features a dynamic prioritization engine, real-time updates via WebSockets, and personalized productivity insights.
@@ -77,3 +79,7 @@ The application is designed for easy deployment:
 
 ---
 **Developed for the Agumentik Group of Companies Summer Internship Assessment.**
+
+## Licensing
+
+Original project code is available under the [MIT License](LICENSE). Third-party components retain their own licenses.
